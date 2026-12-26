@@ -6,6 +6,7 @@ A responsive web application to track income and expenses in real-time.
 
 - Add and delete income/expense transactions
 - Calculate total balance, income, and expense
+- Set a monthly budget for each category, with a warning at 80% and an alert at 100%
 - Data persistence using browser local storage
 - Clean and user-friendly interface
 
@@ -34,5 +35,6 @@ A responsive web application to track income and expenses in real-time.
 
 4. To build for production:
    npm run build
- 
 
+5. To run the tests:
+   npm test
